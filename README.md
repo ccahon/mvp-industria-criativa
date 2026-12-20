@@ -1,0 +1,1 @@
+# mvp-industria-criativa
